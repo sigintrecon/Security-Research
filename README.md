@@ -1,41 +1,53 @@
-# Vulnerability Analysis Notes
+# Security Research
 
-![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)
-![Focus](https://img.shields.io/badge/Focus-Vulnerability%20Analysis-blue?style=for-the-badge)
-![Learning](https://img.shields.io/badge/Approach-Hands--On-orange?style=for-the-badge)
+<p align="center">
+  <img src="https://img.shields.io/badge/Focus-Security%20Research-blue?style=for-the-badge" alt="Security Research">
+  <img src="https://img.shields.io/badge/Approach-Hands--On-orange?style=for-the-badge" alt="Hands-On">
+  <img src="https://img.shields.io/badge/Content-Notes%20%26%20Labs-informational?style=for-the-badge" alt="Notes and Labs">
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Active">
+</p>
 
-A practical collection of my cybersecurity notes, vulnerability research, and hands-on lab exercises.
+A collection of cybersecurity research, technical notes, and hands-on security labs.
 
-This repository documents what I learn while exploring vulnerability assessment, security testing, and exploitation techniques. The goal is to understand how vulnerabilities work, how to identify them, and how they can affect real systems.
+This repository documents practical work and concepts explored across different areas of cybersecurity. It includes vulnerability analysis, security testing techniques, exploitation concepts, and lab exercises designed to understand how security weaknesses are discovered and demonstrated.
+
+## What You'll Find Here
+
+- **Vulnerability Analysis** — Understanding security vulnerabilities, their root causes, and potential impact.
+- **Security Testing** — Techniques and tools used to examine systems and identify security weaknesses.
+- **Exploitation** — Practical demonstrations of exploitation techniques in controlled lab environments.
+- **Privilege Escalation** — Exploring common misconfigurations and privilege escalation paths.
+- **Technical Notes** — Commands, methodologies, observations, and useful references.
 
 ## Repository Structure
 
 | Directory | Description |
 |---|---|
-| `notes/` | Vulnerability assessment concepts and fundamentals |
-| `cheatsheets/` | Useful commands and tool references |
-| `report-template/` | Vulnerability reporting template |
-| `assets/` | Diagrams and supporting images |
+| `Labs/` | Hands-on cybersecurity labs, walkthroughs, and technical findings. |
+| `notes/` | Technical notes and cybersecurity concepts. |
+| `cheatsheets/` | Useful commands, tools, and quick references. |
+| `report-template/` | Template for documenting security findings. |
+| `assets/` | Supporting diagrams and images. |
 
-## Topics Covered
+## Practical Labs
 
-- Vulnerability Assessment vs. Penetration Testing
-- Vulnerability Databases and CVE
-- CVSS Scoring
-- Security Assessment Tools
-- Manual Vulnerability Mapping
-- Practical Vulnerability Analysis
+The `Labs/` directory contains practical exercises from cybersecurity training platforms and other controlled environments.
 
-## Hands-on Labs
+Current documented work includes:
 
-Practical exercises and vulnerability analysis based on platforms such as TryHackMe, along with relevant tools and public security research.
+- **Heartbleed** — Analysis of the vulnerability, its underlying cause, and security implications.
+- **RootMe** — Web enumeration, file upload testing, reverse shell access, and Linux privilege escalation.
 
-## Purpose
+Each lab focuses on the methodology, commands, observations, and technical reasoning behind the exercise.
 
-This is an ongoing learning project. I focus on documenting the methodology, understanding the underlying concepts, and keeping useful technical references in one place.
+## Research Approach
 
-**Learning by doing. Documenting what matters.**
+The focus is on understanding the technical details rather than simply collecting results. Practical exercises are used to examine how vulnerabilities and security weaknesses behave, while notes help preserve the methodology and lessons learned.
+
+All exploitation activities are performed in authorized labs or controlled environments.
 
 ---
 
-Maintained by [SigintRecon](https://github.com/sigintrecon)
+**Maintained by [SigintRecon](https://github.com/sigintrecon)**
+
+*Research. Practice. Understand.*
